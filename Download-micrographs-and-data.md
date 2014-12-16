@@ -4,7 +4,7 @@ EMPIAR accession number 10002:
 
 http://www.ebi.ac.uk/pdbe/emdb/empiar/entry/10002
 
-### Download data files from Data Dryad
+#### Download data files from Data Dryad
 
 The particle coordinates, CTF information, and refinement info are in a zipped folder hosted by Data Dryad:
 
