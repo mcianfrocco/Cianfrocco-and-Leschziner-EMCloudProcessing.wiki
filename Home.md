@@ -3,7 +3,7 @@
 _Table of contents:_
 
 1. [Download micrographs and data] (https://github.com/mcianfrocco/Cianfrocco-and-Leschziner-2014-EMCloudProcessing/wiki/Download-micrographs-and-data)
-1. Extract particles 
+1. [Extract particles] (https://github.com/mcianfrocco/Cianfrocco-and-Leschziner-2014-EMCloudProcessing/wiki/Extract-particles) 
 1. Perform 3D classification
 1. Refine single model to high resolution
 1. Calculate local resolution & filter map
