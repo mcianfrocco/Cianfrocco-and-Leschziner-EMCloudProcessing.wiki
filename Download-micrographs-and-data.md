@@ -1,6 +1,8 @@
 #### Download micrographs from EMPIAR database
 
-EMPIAR accession number 10002: http://www.ebi.ac.uk/pdbe/emdb/empiar/entry/10002
+EMPIAR accession number 10002: 
+
+http://www.ebi.ac.uk/pdbe/emdb/empiar/entry/10002
 
 ### Download data files from Data Dryad
 
