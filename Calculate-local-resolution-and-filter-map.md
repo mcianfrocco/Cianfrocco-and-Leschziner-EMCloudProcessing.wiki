@@ -12,7 +12,7 @@ Filter map using _bfactor.exe_ within _bfactor.csh_:
 
 <pre>#!/bin/csh
 
-/programs/x/bfactor/1.04/bin/bfactor.exe  EOF
+/programs/x/bfactor/1.04/bin/bfactor.exe - EOF
 M
 run4_local_refine_ct_ct24_data_3D.mrc
 run4_local_refine_ct_ct24_data_3D_60_filt6.mrc
