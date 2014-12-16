@@ -19,7 +19,7 @@ After 8 - 15 iterations, you'll see that the resolution and 3D volumes converge.
 
 #$ -cwd
 #$ -S /bin/bash
-#$ -pe orte 288
+#$ -pe orte 320
 #$ -q all.q
 #$ -V
 #$ -N run_3Dclass_177_local
