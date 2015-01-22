@@ -31,3 +31,11 @@ At this point, you will continue the refinement using local angular searches (wi
 mpirun relion_refine_mpi --o Class3D/run1_ct13 --continue Class3D/run1_3dclass_it013_optimiser.star --iter 25 --tau2_fudge 4 --oversampling 1 --healpix_order 4 --sigma_ang 3.33333 --offset_range 5 --offset_step 2 --j 1 --dont_combine_weights_via_disc</pre>
 
 Let this run until it finishes at 25 iterations.
+
+For my data, the first and third classes looked to be within the same conformation. Classification data: 
+
+`Class3D/run1_ct13_it025_*`
+
+So I merged these two classes into a single .star file:
+
+`Class3D/run1_ct13_it025_data_class1_and3.star`
