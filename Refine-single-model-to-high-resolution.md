@@ -4,7 +4,7 @@ Select a homogenous class, right click the class, and then save the selected cla
 
 This has been done already, and it is located:
 
-`Relion_refinement/Class3D/run4_local_ct8_it020_data_class2.star` 
+`Class3D/run1_ct13_it025_data_class1_and3.star` 
 
 Now you can submit a Relion 3D auto-refine job with this class. In this example, the last iteration 3D class was provided as the reference and filtered to 60 Angstroms. The script is _run_3Drefine_177pix.run_:
 
