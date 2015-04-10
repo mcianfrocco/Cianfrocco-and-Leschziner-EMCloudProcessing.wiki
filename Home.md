@@ -4,8 +4,8 @@ _Table of contents:_
 
 **Spot instance availability analysis:**
 
-1. [Retrieve spot instance price histories] 
-2. [Calculate]
+1. [Retrieve spot instance price histories] (https://github.com/mcianfrocco/Cianfrocco-and-Leschziner-EMCloudProcessing/wiki/Retrieve-spot-instance-price-histories)
+2. [Calculate percentage time spot instance prices spend below $0.35, $0.45, $0.55, and $0.65/hr]
 
 **Cryo-EM image analysis of 80S yeast ribosome data (EMPIAR 10002):**
 
