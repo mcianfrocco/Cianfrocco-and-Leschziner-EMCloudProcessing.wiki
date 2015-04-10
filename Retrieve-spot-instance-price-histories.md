@@ -1,1 +1,0 @@
-Retrieve spot instance history
