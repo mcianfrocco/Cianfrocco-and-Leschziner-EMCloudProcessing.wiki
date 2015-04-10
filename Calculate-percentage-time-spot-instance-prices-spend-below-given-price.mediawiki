@@ -1,0 +1,17 @@
+After running __get_spot_histories_all_regions_all_zones.py__, to analyze the time spent at each spot instance price for a given region, run the following script: 
+
+<pre>$ ./measure_time_at_spotPrice.py 
+Usage: measure_time_at_spotPrice.py -i [spot history file]
+Options:
+  -h, --help  show this help message and exit
+  -i STRING   Spot history file
+  -d          debug</pre>
+
+This will output something like the following to the terminal: 
+
+<pre>Working on us-west-2.txt
+Fraction time below $0.35/hr:  0.4821
+Fraction time below $0.45/hr:  0.6093
+Fraction time below $0.55/hr:  0.7130
+Fraction time below $0.65/hr:  0.7881</pre>
+
