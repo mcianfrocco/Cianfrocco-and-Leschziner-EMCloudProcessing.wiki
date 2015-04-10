@@ -1,4 +1,4 @@
-# Retrieve spot instance history
+## Retrieve spot instance history
 
 In order to retrieve quickly EC2 instance spot instance history over a given time period, we used a custom python program to return spot instance prices for all regions, all availability zones: 
 
